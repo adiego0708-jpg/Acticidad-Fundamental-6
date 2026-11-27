@@ -233,3 +233,29 @@ button:hover {
 #btnVolverArriba:hover {
     background-color: #2ecc71;
 }
+
+header {
+    position: relative; 
+}
+
+.btn-volver-pia {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #2c3e50; /* Azul muy oscuro/casi negro */
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    font-size: 1.1em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+    z-index: 100; /* Asegura que se dibuje por encima de la imagen */
+}
+
+.btn-volver-pia:hover {
+    background-color: #f39c12; /* Cambia a tu color naranja corporativo */
+    color: #ffffff;
+    transform: scale(1.05); /* Se hace un poquito más grande al pasar el mouse */
+}
