@@ -234,22 +234,17 @@ button:hover {
     background-color: #2ecc71;
 }
 
-.encabezado-titulo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px; /* Separación entre el botón y el título */
-    margin: 15px 0 5px 0;
-    flex-wrap: wrap; /* Si alguien lo ve en celular, evita que se amontone */
+header {
+    position: relative; /* Convierte al header en la zona de referencia para el botón flotante */
 }
 
-.encabezado-titulo h1 {
-    margin: 0; /* Quitamos el margen que traía el h1 para que se alinee con el botón */
-}
-
-/* Ajustes específicos para que este botón no quede tan grande como los demás */
-.btn-volver {
-    margin-top: 0; 
-    padding: 10px 20px;
-    font-size: 0.9em;
+.btn-volver-flotante {
+    position: absolute;
+    top: 25px; /* Separación desde el techo de la página */
+    left: 25px; /* Separación desde la orilla izquierda */
+    font-size: 1.1em; /* Lo hace un poco más grande */
+    padding: 12px 25px; /* Lo hace más pachoncito */
+    margin-top: 0; /* Quita el margen superior por defecto de .btn */
+    z-index: 10; /* Asegura que el botón quede por encima de la foto */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5); /* Agrega sombra para que resalte sobre imágenes claras u oscuras */
 }
